@@ -13,6 +13,9 @@ Una volta installati tutti i componenti di base, apri il terminale e scrivi:
 Vai sulla [pagina del repository](https://github.com/codiceinutile/codiceinutile.org) e fai un fork sul tuo profilo GitHub cliccando sul pulsante in alto a destra **Fork**.
 
 ![Fork Button](assets/fork_button.png)
+
+Una volta cliccato il pulsante, comparirà una finestra che ti chiederà dove vuoi forkare il repository. Ovviamente scegli il tuo profilo personale.
+
 ![Fork Repo](assets/fork_repo.png)
 
 Una volta fatto il fork, assicurati di essere su *tuousername/codiceinutile.org*.
