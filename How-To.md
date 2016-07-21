@@ -12,14 +12,29 @@ Una volta installati tutti i componenti di base, apri il terminale e scrivi:
 # Fork del repository
 Vai sulla [pagina del repository](https://github.com/codiceinutile/codiceinutile.org) e fai un fork sul tuo profilo GitHub cliccando sul pulsante in alto a destra **Fork**.
 
-Una volta fatto il fork (assicurati di essere su *tuousername/codiceinutile.org*) puoi cliccare sul pulsante **Clone or Download** e, se usi l'applicazione [GitHub Desktop](https://desktop.github.com), consiglio di cliccare su **Open in Desktop**.
+![Fork Button](assets/fork_button.png)
+![Fork Repo](assets/fork_repo.png)
+
+Una volta fatto il fork, assicurati di essere su *tuousername/codiceinutile.org*.
+
+![Forked Repo](assets/forked_repo.png)
+
+Puoi cliccare sul pulsante **Clone or Download** e, se usi l'applicazione [GitHub Desktop](https://desktop.github.com), consiglio di cliccare su **Open in Desktop**.
+
+![Clone Repu](assets/clone_repo.png)
 
 Ti si aprirà automaticamente l'applicazione e ti chiederà in che cartella vuoi salvare tutti i file.
 
 # Crea un nuovo branch
 È buona abitudine, quando si collabora a un progetto su GitHub, creare un nuovo *branch* per ogni modifica/feature/ecc. In questo modo le modifiche o le aggiunte fatte non vanno a toccare il codice originale. In pratica è come lavorare a una copia del file.
 
-Per creare un nuovo branch in GitHub Desktop clicca il pulsante **Add a Branch** in alto a sinistra. È consigliabile nominare il branch in modo chiaro in base alle modifiche che si vogliono fare.
+Per creare un nuovo branch in GitHub Desktop clicca il pulsante **Add a Branch** in alto a sinistra.
+
+![Add branch](assets/add_branch.png)
+
+È consigliabile nominare il branch in modo chiaro in base alle modifiche che si vogliono fare.
+
+
 
 # Jekyll in locale
 Da terminale, vai alla cartella dove hai scaricato il codice del sito:
