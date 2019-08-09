@@ -1,1 +1,1 @@
-Welcome to the codiceinutile.org wiki!
+Vuoi aiutarci con il sito? Dai un'occhiata alla documentazione per [macOS](https://github.com/codiceinutile/codiceinutile.org/wiki/Getting-Started-(macOS)) e [Windows](https://github.com/codiceinutile/codiceinutile.org/wiki/Getting-Started-(Windows)) per iniziare.
