@@ -1,5 +1,3 @@
-# Community
-
 La pagina web della *community* di Codice Inutile si trova a [questo indirizzo](https://www.codiceinutile.org/community). Tutti i creative coders possono aggiungersi alla pagina. Per farlo è sufficiente modificare il file `community.yml` presente nella cartella `_data` del sito.
 
 Questo è il template per inserire i propri dati. L'indentazione è fondamentale affinché le informazioni vengano visualizzate nel modo corretto. Per poter modificare il file è necessario avere un account su [GitHub](https://www.github.com).

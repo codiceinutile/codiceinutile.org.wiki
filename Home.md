@@ -1,4 +1,4 @@
-# codiceinutile.org
+## codiceinutile.org
 codiceinutile è un'associazione culturale e una community. Crediamo fermamente nel concetto di **DIWO** *(Do It With Others)* rispetto al **DIY** *(Do It Yourself)*. È per questo che il sito web e gran parte di ciò che riguarda la parte amministrativa dell'associazione si trova su GitHub. Ciascuno può fare la sua parte.
 
 ## Aiutaci con il sito
